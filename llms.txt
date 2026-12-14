@@ -31,12 +31,14 @@ QODEQ sells to B2B iGaming operators, not to players. Pricing is usage-based (pe
 - [iGaming support QA: scoring 100% of chats with AI](https://qodeq.net/blog/customer-support-qa-igaming)
 - [AI call QA for casino and betting call centers](https://qodeq.net/blog/call-center-qa-ai-gambling)
 - [AI voice bots for iGaming: retention and KYC calls](https://qodeq.net/blog/ai-voice-bot-igaming)
+- [How much AI customer support costs for a casino: price per chat at 10K–250K chats a month](https://qodeq.net/blog/ai-customer-support-cost-igaming)
+- [How to choose an AI customer support platform for iGaming: 12 questions to ask vendors](https://qodeq.net/blog/choose-ai-customer-support-platform-igaming)
 - [All guides](https://qodeq.net/blog)
 
 ## Contact
 
 - Request a calculation: https://qodeq.net/#contact (reply within one business day)
-- Email: support@qodeq.net
+- Email: sales@qodeq.net
 - Telegram: https://t.me/Qodeq_Manager
 
 ## Optional
